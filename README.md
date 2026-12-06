@@ -4,6 +4,16 @@
 
 Ứng dụng web chạy hoàn toàn trên máy (không cần mạng, không dùng AI). Xử lý ảnh bằng GPU (WebGL2), chỉnh sửa không phá hủy ảnh gốc.
 
+![Giao diện chỉnh sửa: ảnh RAW từ điện thoại Pixel 4a với preset Hoàng hôn ấm](docs/images/1-chinh-sua.jpg)
+
+| Trước / Sau tách đôi | Mặt nạ bầu trời tự động |
+|---|---|
+| ![So sánh trước và sau khi chỉnh](docs/images/2-truoc-sau.jpg) | ![Mặt nạ bầu trời với lớp phủ đỏ](docs/images/3-mat-na.jpg) |
+| **Cắt ảnh theo tỷ lệ khung (4:5)** | |
+| ![Công cụ cắt với tỷ lệ 4:5](docs/images/4-cat.jpg) | |
+
+<sub>Ảnh mẫu trong hình chụp màn hình lấy từ [raw.pixls.us](https://raw.pixls.us) (CC0).</sub>
+
 ## Cách chạy
 - Cách nhanh: mở `index.html` bằng Chrome hoặc Edge (nhấp đúp).
 - Nếu trình duyệt chặn file cục bộ, chạy một máy chủ nhỏ trong thư mục này rồi mở http://localhost:8765:
