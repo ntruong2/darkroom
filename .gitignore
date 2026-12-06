@@ -1,0 +1,7 @@
+# ảnh RAW mẫu để thử (nặng ~390 MB)
+samples/
+# bản đóng gói để đăng web (tạo lại bằng: node build.js)
+dist/
+*.zip
+node_modules/
+.claude/
