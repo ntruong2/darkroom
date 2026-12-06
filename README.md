@@ -1,5 +1,7 @@
 # Darkroom — chỉnh ảnh offline kiểu Lightroom
 
+**Dùng thử ngay:** https://darkroom2.pages.dev/
+
 Ứng dụng web chạy hoàn toàn trên máy (không cần mạng, không dùng AI). Xử lý ảnh bằng GPU (WebGL2), chỉnh sửa không phá hủy ảnh gốc.
 
 ## Cách chạy
